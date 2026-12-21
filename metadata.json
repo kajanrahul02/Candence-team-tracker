@@ -1,0 +1,6 @@
+{
+  "name": "Cadence — Team Availability Tracker",
+  "description": "Real-time team availability dashboard backed by SQLite with confirmed server updates, rollback on failure, search, role filtering, and live Server-Sent Events sync.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
